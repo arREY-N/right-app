@@ -1,17 +1,10 @@
-import { Text, View } from 'react-native';
+import { Stack } from 'expo-router';
 
 export const unstable_settings = {
 	initialRouteName: '(tabs)',
 };
 
 export default function RootLayout() {
-	return <RootLayoutNav />;
+	return <Stack screenOptions={{ headerShown: false }} />;
 }
 
-function RootLayoutNav() {
-	return (
-		<View>
-			<Text>RootLayoutNav</Text>
-		</View>
-	);
-}
